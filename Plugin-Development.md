@@ -5,8 +5,8 @@
 
 1. Start up Eclipse (create a new directory to use as the workspace - not the cloned repo above^)
 
-1. Import the project (multiple ways to do this):
-
+1. Import the projects (multiple ways to do this):
+  * Using Git
     1. Click on Window > Show View > Other...
 
     1. Search "git" and click on `Git Repositories`
@@ -16,6 +16,16 @@
     1. Add the `liberty-tools-eclipse` directory that you cloned in step 1. 
 
     1. Right click on the new repo and `Import Projects`
+
+  * OR 
+
+    1. **File->Import -> General -> Existing Projects into Workspace**
+
+    1. In the "Select root directory" type the `liberty-tools-eclipse` directory that you cloned in step 1 and hit "Browse".
+
+    1. Click to select the option "Search for nested projects".
+	1. Click "Finish".
+
 
 ## Starting the development workspace
 
