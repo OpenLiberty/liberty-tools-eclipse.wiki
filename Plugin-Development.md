@@ -24,26 +24,41 @@
     1. In the "Select root directory" type the `liberty-tools-eclipse` directory that you cloned in step 1 and hit "Browse".
 
     1. Click to select the option "Search for nested projects".
-	1. Click "Finish".
+
+    1. Click "Finish".
+
+You will now see a single top-level folder in the "Project Explorer" view.  You can also switch to the Java perspective and the "Package Explorer" view to see the top-level project plus the nested child projects.
 
 
 ## Starting the development workspace
 
-1. Setup the target platform information (versions, addons and such):
+1. Setup the target platform information (versions, addons and such).  This will allow you to define a "child" Eclipse to run, debug, and test against, from your host/parent Eclipse.
 
     1. Go to `releng/target-platform`  and open `target-platform.target`
 
-    1. Click `Set as Active Target Platform` in the top Right
+    1. Click `Set as Active Target Platform` in the top Right.   (This will download plugin and feature metadata from Eclipse update sites so make take a few minutes to complete).
+
+1. Do a mvn build
+
+    1. From the top-level project, do `mvn install -DskipTests=true` from terminal (or right-click->Run As->Maven build ... and in the "Goals" box type in `install -DskipTests=true`).
+    
+    1. Navigate to the `liberty-mpls` project and hit `<F5>` (or right-click->Refresh).
 
 1. Launch the plugin (this will open a "child" Eclipse window with the plugin installed)
 
-    > NOTE: At the moment, we either need to launch the child eclipse app with `MAVEN_HOME`/`GRADLE_HOME` configured OR make sure the Maven/Gradle wrapper (mvnw/gradlew) is included in whatever test app we import.
+    1. Navigate to the `liberty` project  (`bundles/liberty` under the top-level project)
 
-    1. Under `bundles` right click on `liberty`
+    1. Right-click -> Run As > Eclipse Application 
 
-    1. (Wrapper in test app) Run As > Eclipse Application 
+1.  Setting PATH (if necessary, you might not need if you already have it set from the parent Eclipse)
 
-    1. (Setting MAVEN_HOME) Run As > Run Configurations > Eclipse Application > New Configuration > Environment tab > Add your MAVEN_HOME variable here
+    1. Open your Run Configuration in the "Run Configurations" editor, e.g. Run As > Run Configurations > Eclipse Application 
+
+    1. From the "Environment" tab, add your PATH variable here 
+     
+        * You can use the "Select" button to populate from an existing environment variable)
+
+        * You can use the value `${env_var:PATH}:<...your mvn path ...>` to populate in terms of your existing PATH env var
 
 
 ## Notes: 
