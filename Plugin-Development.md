@@ -30,15 +30,15 @@
 You will now see a single top-level folder in the "Project Explorer" view.  You can also switch to the Java perspective and the "Package Explorer" view to see the top-level project plus the nested child projects.
 
 
-## Starting the development workspace
+## Run/Debug the Liberty Tools feature in a child Eclipse environment
 
-1. Setup the target platform information (versions, addons and such).  This will allow you to define a "child" Eclipse to run, debug, and test against, from your host/parent Eclipse.
+1. Setup the target platform information (versions, addons and such).  
 
     1. Go to `releng/target-platform`  and open `target-platform.target`
 
     1. Click `Set as Active Target Platform` in the top Right.   (This will download plugin and feature metadata from Eclipse update sites so make take a few minutes to complete).
 
-1. Do a mvn build
+1. Do a Maven build to copy the binaries in place
 
     1. From the top-level project, do `mvn install -DskipTests=true` from terminal (or right-click->Run As->Maven build ... and in the "Goals" box type in `install -DskipTests=true`).
     
@@ -50,15 +50,27 @@ You will now see a single top-level folder in the "Project Explorer" view.  You 
 
     1. Right-click -> Run As > Eclipse Application 
 
+      * For debug set breakpoints (if desired) and do "Debug As" instead of "Run As" using the same Run/Debug Configuration
+
 1.  Setting PATH (if necessary, you might not need if you already have it set from the parent Eclipse)
 
-    1. Open your Run Configuration in the "Run Configurations" editor, e.g. Run As > Run Configurations > Eclipse Application 
+    1. Open your Run Configuration in the "Run Configurations" editor, e.g. Run As > Run Configurations > Eclipse Application       
 
     1. From the "Environment" tab, add your PATH variable here 
      
         * You can use the "Select" button to populate from an existing environment variable)
 
-        * You can use the value `${env_var:PATH}:<...your mvn path ...>` to populate in terms of your existing PATH env var
+        * You can use the value `${env_var:PATH};<...your mvn path ...>` to populate in terms of your existing PATH env var
+
+## Run tests from the command line
+
+1. Run all tests
+   
+    *  mvn install
+
+1. Run a single test class (no apparent way to run individual test methods though)
+
+    * mvn verify -DtestClass=io.openliberty.tools.eclipse.test.it.LibertyPluginSWTBotDashboardTest
 
 
 ## Notes: 
