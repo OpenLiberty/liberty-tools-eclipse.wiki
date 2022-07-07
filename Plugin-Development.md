@@ -73,6 +73,10 @@ You will now see a single top-level folder in the "Project Explorer" view.  You 
     * mvn verify -DtestClass=io.openliberty.tools.eclipse.test.it.LibertyPluginSWTBotDashboardTest
 
 
+1. Run a single test class with test JVM in debug mode
+
+    * mvn verify -DtestClass=io.openliberty.tools.eclipse.test.it.LibertyPluginSWTBotDashboardTest  -DdebugPort=5005
+
 ## Notes: 
 
 * Supported Java version: 11 and 17
