@@ -38,6 +38,8 @@ You will now see a single top-level folder in the "Project Explorer" view.  You 
 
     1. Click `Set as Active Target Platform` in the top Right.   (This will download plugin and feature metadata from Eclipse update sites so make take a few minutes to complete).
 
+    1. If you get red X(s), iteratively do **Project->Clean** (and let it rebuild automatically) and then hit the `Set as Active Target Platform` again and wait for the X(s) to go away.  No idea why this is sometimes needed.
+
 1. Do a Maven build to copy the binaries in place
 
     1. From the top-level project, do `mvn install -DskipTests=true` from terminal (or right-click->Run As->Maven build ... and in the "Goals" box type in `install -DskipTests=true`).
