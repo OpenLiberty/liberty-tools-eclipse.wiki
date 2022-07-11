@@ -106,3 +106,5 @@ You will now see a single top-level folder in the "Project Explorer" view.  You 
 ## Notes: 
 
 * Supported Java version: 11 and 17
+
+* Maven and Gradle executables must be on the PATH variable.   Note that Java 17 support requires Gradle v7.3 or greater.
