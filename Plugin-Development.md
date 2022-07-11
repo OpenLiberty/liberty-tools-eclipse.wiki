@@ -94,12 +94,13 @@ You will now see a single top-level folder in the "Project Explorer" view.  You 
          * You can adjust configuration to run a test selection other than all tests.  You can also set env vars if necessary in the "Environment" tab.
          * Note the "Test runner" drop-down selection should show "JUnit 5".
 
-![image](https://user-images.githubusercontent.com/4081634/178267079-0548ce43-ffb1-427a-b33d-f93483bd7e3c.png)
-
 
     3. Click "Run" to run the tests in a child Eclipse defined via the target platform.
 
 **NOTE:** You can use the same configuration with "Debug As" to step through code in the debugger while exercising the tests.
+
+![image](https://user-images.githubusercontent.com/4081634/178267079-0548ce43-ffb1-427a-b33d-f93483bd7e3c.png)
+
 
 
 ## Notes: 
