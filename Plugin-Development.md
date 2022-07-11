@@ -44,11 +44,11 @@ You will now see a single top-level folder in the "Project Explorer" view.  You 
 
     1. From the top-level project, do `mvn install -DskipTests=true` from terminal (or right-click->Run As->Maven build ... and in the "Goals" box type in `install -DskipTests=true`).
     
-    1. Navigate to the `liberty-mpls` project and hit `<F5>` (or right-click->Refresh).
+    1. Navigate to the `io.openliberty.tools.eclipse.lsp4e` project and hit `<F5>` (or right-click->Refresh).
 
 1. Launch the plugin (this will open a "child" Eclipse window with the plugin installed)
 
-    1. Navigate to the `liberty` project  (`bundles/liberty` under the top-level project)
+    1. Navigate to the `io.openliberty.tools.eclipse.ui`  project  (`bundles/`io.openliberty.tools.eclipse.ui` under the top-level project)
 
     1. Right-click -> Run As > Eclipse Application 
 
@@ -107,4 +107,4 @@ You will now see a single top-level folder in the "Project Explorer" view.  You 
 
 * Supported Java version: 11 and 17
 
-* Maven and Gradle executables must be on the PATH variable.   Note that Java 17 support requires Gradle v7.3 or greater.
+* Maven and Gradle executables must be on the PATH variable (and possibly Docker if using the devc operation).   Note that Java 17 support requires Gradle v7.3 or greater.
