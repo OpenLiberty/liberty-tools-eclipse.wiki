@@ -30,7 +30,7 @@
 You will now see a single top-level folder in the "Project Explorer" view.  You can also switch to the Java perspective and the "Package Explorer" view to see the top-level project plus the nested child projects.
 
 
-## Run/Debug the Liberty Tools feature in a child Eclipse environment
+## Run/Debug the Liberty Tools feature from Eclipse in a child Eclipse environment
 
 1. Setup the target platform information (versions, addons and such).  
 
@@ -78,6 +78,26 @@ You will now see a single top-level folder in the "Project Explorer" view.  You 
 1. Run a single test class with test JVM in debug mode
 
     * mvn verify -DtestClass=io.openliberty.tools.eclipse.test.it.LibertyPluginSWTBotDashboardTest  -DdebugPort=5005
+
+## Run/Debug tests from Eclipse in a child Eclipse environment
+
+1. Install the SWTBot feature
+
+    1. Help -> Eclipse MarketPlace -> (type "swtbot" <Enter>) click "Install" button, etc.
+
+2. Configure the test Run/Debug configuration
+
+    1. Right-click 'tests' project, "Run As -> Run Configurations" select "JUnit Plug-in Test" and click "New launch configuration" button in the upper-left.  (Or, just do "Run As->JUnit Plug-in Test" and let Eclipse generate the run configuration for you even though it won't work the first time).
+
+    2. In the "Test" tab of the run configuration editor (the first one selected by default) **UNCHECK** the "Run in UI thread" checkbox.  Otherwise the tests will hang.
+
+         * You can adjust configuration to run a test selection other than all tests.  You can also set env vars if necessary in the "Environment" tab.
+         * Note the "Test runner" drop-down selection should show "JUnit 5".
+
+    3. Click "Run" to run the tests in a child Eclipse defined via the target platform.
+
+**NOTE:** You can use the same configuration with "Debug As" to step through code in the debugger while exercising the tests.
+
 
 ## Notes: 
 
