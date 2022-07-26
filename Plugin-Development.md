@@ -108,3 +108,9 @@ You will now see a single top-level folder in the "Project Explorer" view.  You 
 * Supported Java version: 11 and 17
 
 * Maven and Gradle executables must be on the PATH variable (and possibly Docker if using the devc operation).   Note that Java 17 support requires Gradle v7.3 or greater.
+
+## Language Server Debug
+
+### Liberty LS
+
+To debug lemminx, start the hosting Eclipse with JVM sysprop like:  `-Dorg.eclipse.wildwebdeveloper.xml.internal.XMLLanguageServer.debugPort=8000`  (from [https://github.com/eclipse/wildwebdeveloper/blob/master/org.eclipse.wildwebdevelop[…]rg/eclipse/wildwebdeveloper/xml/internal/XMLLanguageServer.java](https://github.com/eclipse/wildwebdeveloper/blob/master/org.eclipse.wildwebdeveloper.xml/src/org/eclipse/wildwebdeveloper/xml/internal/XMLLanguageServer.java#L77))
