@@ -1,5 +1,7 @@
-1. Run `mvn clean install` to build the plugin repository at `releng/io.openliberty.tools.update/target/repository`
-1. Sign the jar files located in `features` and `plugins` (no need to sign the content.jar or artifact.jar)
-1. Replace the unsigned jars with the signed jars in the same "repository" directory
-1. Run the following command to update the "checksum" values in the artifact.xml with the new checksum values of the signed jars:
-> mvn -pl releng tycho-p2-repository:fix-artifacts-metadata
+1. Run the `build.sh` script found under the `ci` directory. This will clone and build the latest code from https://github.com/OpenLiberty/liberty-tools-eclipse. The built repo and zip will be in the `ci/release_artifacts` directory.
+
+1. Sign the jar files located in `features` and `plugins` (no need to sign the content.jar or artifact.jar).
+
+1. Replace the unsigned jars with the signed jars in the same "ci/release_artifacts/repository" directory.
+
+1. Run the `build3.sh` script found under the `ci` directory. This will update the checksum values for the signed jar files.
