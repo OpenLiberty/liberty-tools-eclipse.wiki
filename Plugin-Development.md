@@ -48,7 +48,7 @@ You will now see a single top-level folder in the "Project Explorer" view.  You 
 
 1. Launch the plugin (this will open a "child" Eclipse window with the plugin installed)
 
-    1. Navigate to the `io.openliberty.tools.eclipse.ui`  project  (`bundles/`io.openliberty.tools.eclipse.ui` under the top-level project)
+    1. Navigate to the `io.openliberty.tools.eclipse.ui`  project  (`bundles/io.openliberty.tools.eclipse.ui` under the top-level project)
 
     1. Right-click -> Run As > Eclipse Application 
 
