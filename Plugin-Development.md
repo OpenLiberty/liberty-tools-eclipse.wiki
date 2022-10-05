@@ -3,7 +3,7 @@
 1. Clone project from git 
     > git clone git@github.com:OpenLiberty/liberty-tools-eclipse.git
 
-1. Start up Eclipse (create a new directory to use as the workspace - not the cloned repo above^)
+1. Start up Eclipse (create a new directory to use as the workspace - not the cloned repo above)
 
 1. Import the projects (multiple ways to do this):
   * Using Git
@@ -105,7 +105,7 @@ You will now see a single top-level folder in the "Project Explorer" view.  You 
 
 ## Notes: 
 
-* Supported Java version: 11 and 17
+* Supported Java version: 17
 
 * Maven and Gradle executables must be on the PATH variable (and possibly Docker if using the devc operation).   Note that Java 17 support requires Gradle v7.3 or greater.
 
@@ -115,9 +115,18 @@ You will now see a single top-level folder in the "Project Explorer" view.  You 
 
 To debug lemminx, start the hosting Eclipse with JVM sysprop like:  `-Dorg.eclipse.wildwebdeveloper.xml.internal.XMLLanguageServer.debugPort=8000`  (from [https://github.com/eclipse/wildwebdeveloper/blob/master/org.eclipse.wildwebdevelop[…]rg/eclipse/wildwebdeveloper/xml/internal/XMLLanguageServer.java](https://github.com/eclipse/wildwebdeveloper/blob/master/org.eclipse.wildwebdeveloper.xml/src/org/eclipse/wildwebdeveloper/xml/internal/XMLLanguageServer.java#L77))
 
-### MicroProfile LS
+### Debugger
 
-To debug MicroProfile LS , start the hosting Eclipse with JVM sysprop like:  `-Dio.openliberty.tools.eclipse.mpls.LibertyMPLSConnection.debugPort=8001`
+To debug all the language servers, start the hosting Eclipse with JVM sysprop like this (set in **Arguments** tab under **VM Arguments**): 
+ 
+> -Dio.openliberty.tools.eclipse.mpls.LibertyMPLSConnection.debugPort=8000
+
+> -Dorg.eclipse.wildwebdeveloper.xml.internal.XMLLanguageServer.debugPort=8001
+
+> -Dio.openliberty.tools.eclipse.liberty.languageserver.LibertyLSConnection.debugPort=8002
+
+You can narrow this down to a subset if you'd like it to be less disruptive.
+
 ## Preparing new version
 
 `mvn org.eclipse.tycho:tycho-versions-plugin:2.7.0:set-version -DnewVersion=0.2.0-SNAPSHOT` 
