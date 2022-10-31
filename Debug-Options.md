@@ -1,3 +1,8 @@
+Make a 'debug.opts' file like below and run with:
+
+`PATH="$PATH:C:\mvn\bin:C:\gradle7\gradle-7.4.2-bin\gradle-7.4.2\bin" mvn clean install -Dosgi.debug="C:/wdt2/debug.opts" -Dtycho.showEclipseLog`
+
+### debug.opts
 ```
 io.openliberty.tools.eclipse/trace/utils=true
 io.openliberty.tools.eclipse/debug=true
