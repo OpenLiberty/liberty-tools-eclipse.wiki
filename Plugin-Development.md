@@ -70,7 +70,7 @@ You will now see a single top-level folder in the "Project Explorer" view.  You 
 
     *  mvn install -DmvnPath="C:\mvn\bin" -DgradlePath="C:\gradle7\gradle-7.4.2-bin\gradle-7.4.2\bin"   
 
-1. Run all tests with trace streamed to stdout (**/path/to/debug.opts** here should have contents like [here](https://github.com/OpenLiberty/liberty-tools-eclipse/blob/main/tests/resources/ci/debug.opts))
+1. Run all tests with trace streamed to stdout (**/path/to/debug.opts** here should have contents like [here](https://github.com/OpenLiberty/liberty-tools-eclipse/wiki/Debug-Options#debugopts))
 
     *  mvn install -DmvnPath="C:\mvn\bin" -DgradlePath="C:\gradle7\gradle-7.4.2-bin\gradle-7.4.2\bin"   -Dosgi.debug="/path/to/debug.opts"
  -Dtycho.showEclipseLog
