@@ -10,3 +10,12 @@ io.openliberty.tools.eclipse/trace/tools=true
 io.openliberty.tools.eclipse/trace/handlers=true
 io.openliberty.tools.eclipse/trace/ui=true
 ```
+
+## For an end-user install
+
+The **eclipse.ini** could look like:
+```
+-consoleLog
+-vmargs
+-Dosgi.debug=C:/wdt2/debug.opts
+```
