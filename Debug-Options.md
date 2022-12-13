@@ -13,6 +13,11 @@ io.openliberty.tools.eclipse/trace/handlers=true
 io.openliberty.tools.eclipse/trace/ui=true
 ```
 
+## For Lemminx (XML Language Server ) 
+
+Run with env var LEMMINX_DEBUG:  
+> `LEMMINX_DEBUG=true eclipse.exe ...`
+
 ## For an end-user install
 
 The **eclipse.ini** could look like:
