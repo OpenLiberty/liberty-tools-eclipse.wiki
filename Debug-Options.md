@@ -31,5 +31,6 @@ The **eclipse.ini** could look like:
 
 1. Create a file in the project app root named `.mvn/jvm.config` with contents:
 `-Xdebug -Xrunjdwp:transport=dt_socket,server=y,suspend=y,address=8000`
+(or use **suspend=n** if that's more convenient)
 
 (not sure what version of Maven adds this support...just look in the 'mvn' script to see if this is read)
