@@ -34,3 +34,24 @@ The **eclipse.ini** could look like:
 (or use **suspend=n** if that's more convenient)
 
 (not sure what version of Maven adds this support...just look in the 'mvn' script to see if this is read)
+
+
+# Language Server Debug
+
+## Liberty LS
+
+To debug lemminx, start the hosting Eclipse with JVM sysprop like:  `-Dorg.eclipse.wildwebdeveloper.xml.internal.XMLLanguageServer.debugPort=8000`  (from [https://github.com/eclipse/wildwebdeveloper/blob/master/org.eclipse.wildwebdevelop[…]rg/eclipse/wildwebdeveloper/xml/internal/XMLLanguageServer.java](https://github.com/eclipse/wildwebdeveloper/blob/master/org.eclipse.wildwebdeveloper.xml/src/org/eclipse/wildwebdeveloper/xml/internal/XMLLanguageServer.java#L77))
+
+## Debugger
+
+To debug all the language servers, start the hosting Eclipse with JVM sysprop like this (set in **Arguments** tab under **VM Arguments**): 
+ 
+> -Dio.openliberty.tools.eclipse.mpls.LibertyMPLSConnection.debugPort=8000
+
+> -Dorg.eclipse.wildwebdeveloper.xml.internal.XMLLanguageServer.debugPort=8001
+
+> -Dio.openliberty.tools.eclipse.liberty.languageserver.LibertyLSConnection.debugPort=8002
+
+> -Dio.openliberty.tools.eclipse.jakarta.languageserver.JakartaLSConnection.debugPort=8003
+
+You can narrow this down to a subset if you'd like it to be less disruptive.
