@@ -106,33 +106,11 @@ You will now see a single top-level folder in the "Project Explorer" view.  You 
 
 ![image](https://user-images.githubusercontent.com/4081634/178267079-0548ce43-ffb1-427a-b33d-f93483bd7e3c.png)
 
-
-
 ## Notes: 
 
 * Supported Java version: 17
 
 * Maven and Gradle executables must be on the PATH variable (and possibly Docker if using the devc operation).   Note that Java 17 support requires Gradle v7.3 or greater.
-
-## Language Server Debug
-
-### Liberty LS
-
-To debug lemminx, start the hosting Eclipse with JVM sysprop like:  `-Dorg.eclipse.wildwebdeveloper.xml.internal.XMLLanguageServer.debugPort=8000`  (from [https://github.com/eclipse/wildwebdeveloper/blob/master/org.eclipse.wildwebdevelop[…]rg/eclipse/wildwebdeveloper/xml/internal/XMLLanguageServer.java](https://github.com/eclipse/wildwebdeveloper/blob/master/org.eclipse.wildwebdeveloper.xml/src/org/eclipse/wildwebdeveloper/xml/internal/XMLLanguageServer.java#L77))
-
-### Debugger
-
-To debug all the language servers, start the hosting Eclipse with JVM sysprop like this (set in **Arguments** tab under **VM Arguments**): 
- 
-> -Dio.openliberty.tools.eclipse.mpls.LibertyMPLSConnection.debugPort=8000
-
-> -Dorg.eclipse.wildwebdeveloper.xml.internal.XMLLanguageServer.debugPort=8001
-
-> -Dio.openliberty.tools.eclipse.liberty.languageserver.LibertyLSConnection.debugPort=8002
-
-> -Dio.openliberty.tools.eclipse.jakarta.languageserver.JakartaLSConnection.debugPort=8003
-
-You can narrow this down to a subset if you'd like it to be less disruptive.
 
 ## Preparing new version
 
