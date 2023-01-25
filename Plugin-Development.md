@@ -130,6 +130,8 @@ To debug all the language servers, start the hosting Eclipse with JVM sysprop li
 
 > -Dio.openliberty.tools.eclipse.liberty.languageserver.LibertyLSConnection.debugPort=8002
 
+> -Dio.openliberty.tools.eclipse.jakarta.languageserver.JakartaLSConnection.debugPort=8003
+
 You can narrow this down to a subset if you'd like it to be less disruptive.
 
 ## Preparing new version
