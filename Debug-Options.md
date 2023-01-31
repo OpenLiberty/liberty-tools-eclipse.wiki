@@ -22,9 +22,8 @@ Run with env var LEMMINX_DEBUG:
 
 The **eclipse.ini** could look like:
 ```
--consoleLog
--vmargs
--Dosgi.debug=C:/wdt2/debug.opts
+-debug 
+C:/wdt2/debug.opts
 ```
 
 # Attaching Debugger to Maven while running from Liberty Tools Eclipse
@@ -55,3 +54,11 @@ To debug all the language servers, start the hosting Eclipse with JVM sysprop li
 > -Dio.openliberty.tools.eclipse.jakarta.languageserver.JakartaLSConnection.debugPort=8003
 
 You can narrow this down to a subset if you'd like it to be less disruptive.
+
+## Debugging end-user install
+
+Like any Java process, you can include this at some point after the -vmargs:
+```text
+-vmargs
+-Xrunjdwp:transport=dt_socket,server=y,suspend=y,address=8000
+```
