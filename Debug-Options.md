@@ -26,7 +26,7 @@ The **eclipse.ini** could look like:
 C:/wdt2/debug.opts
 ```
 
-# Attaching Debugger to Maven while running from Liberty Tools Eclipse
+# Attaching Debugger to Maven while running from Liberty Tools Eclipse (since the user can't run 'mvnDebug')
 
 1. Create a file in the project app root named `.mvn/jvm.config` with contents:
 `-Xdebug -Xrunjdwp:transport=dt_socket,server=y,suspend=y,address=8000`
