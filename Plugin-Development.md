@@ -34,7 +34,7 @@ You will now see a single top-level folder in the "Project Explorer" view.  You 
 
 1. Setup the target platform information (versions, addons and such).  
 
-    1. Go to `releng/target-platform`  and open `target-platform.target`
+    1. Go to `releng` and open the target platform of the appropriate Eclipse release `target-platform-xxxxx/target-platform-xxxx.target` file.  (Eclipse will warn about terrible things if you try to load a target file based on a newer version of Eclipse than the "parent" Eclipse IDE you're running out of).
 
     1. Click `Set as Active Target Platform` in the top Right.   (This will download plugin and feature metadata from Eclipse update sites so make take a few minutes to complete).
 
@@ -96,7 +96,11 @@ Xvfb :1 -ac -screen 0 1024x768x8 & export DISPLAY=:1
 
     1. Help -> Eclipse MarketPlace -> (type "swtbot" <Enter>) click "Install" button, etc.
 
-2. Configure the test Run/Debug configuration
+2. Load the Target Platform
+
+(Same as [above](https://github.com/OpenLiberty/liberty-tools-eclipse/wiki/Plugin-Development/#rundebug-the-liberty-tools-feature-from-eclipse-in-a-child-eclipse-environment)). 
+
+3. Configure the test Run/Debug configuration
 
     1. Right-click 'tests' project, "Run As -> Run Configurations" select "JUnit Plug-in Test" and click "New launch configuration" button in the upper-left.  (Or, just do "Run As->JUnit Plug-in Test" and let Eclipse generate the run configuration for you even though it won't work the first time).
 
@@ -115,8 +119,11 @@ Xvfb :1 -ac -screen 0 1024x768x8 & export DISPLAY=:1
 ## Notes: 
 
 * Supported Java version: 17
+  * Note that Java 17 support requires Gradle v7.3 or greater.
 
-* Maven and Gradle executables must be on the PATH variable (and possibly Docker if using the devc operation).   Note that Java 17 support requires Gradle v7.3 or greater.
+* You may need to configure Maven and Gradle executables and possibly Docker if using the devc operation.
+  * You can set the PATH variable on the Run/Debug Configuration's **Environment** tab.  Or you can use JVM sysprops on the **Arguments** tab, e.g. `-Dio.liberty.tools.eclipse.tests.mvnexecutable.path="C:\mvn" -Dio.liberty.tools.eclipse.tests.gradleexecutable.path="C:\gradle7\gradle-7.4.2-bin\gradle-7.4.2"`
+
 
 ## Preparing new version
 
