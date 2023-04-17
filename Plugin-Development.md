@@ -74,21 +74,21 @@ Xvfb :1 -ac -screen 0 1024x768x8 & export DISPLAY=:1
 
 1. Run all tests (pointing to locally-installed Mvn/Gradle)
 
-    *  mvn install -DmvnPath="C:\mvn\bin" -DgradlePath="C:\gradle7\gradle-7.4.2-bin\gradle-7.4.2\bin"   
+    *  mvn install -DmvnPath="C:\mvn" -DgradlePath="C:\gradle7\gradle-7.4.2-bin\gradle-7.4.2"   
 
 1. Run all tests with trace streamed to stdout (**/path/to/debug.opts** here should have contents like [here](https://github.com/OpenLiberty/liberty-tools-eclipse/wiki/Debug-Options#debugopts))
 
-    *  mvn install -DmvnPath="C:\mvn\bin" -DgradlePath="C:\gradle7\gradle-7.4.2-bin\gradle-7.4.2\bin"   -Dosgi.debug="/path/to/debug.opts"
+    *  mvn install -DmvnPath="C:\mvn" -DgradlePath="C:\gradle7\gradle-7.4.2-bin\gradle-7.4.2"   -Dosgi.debug="/path/to/debug.opts"
  -Dtycho.showEclipseLog
 
 1. Run a single test class (no apparent way to run individual test methods though)
 
-    * mvn verify -DtestClass=io.openliberty.tools.eclipse.test.it.LibertyPluginSWTBotDashboardTest -DmvnPath="C:\mvn\bin" -DgradlePath="C:\gradle7\gradle-7.4.2-bin\gradle-7.4.2\bin"   
+    * mvn verify -DtestClass=io.openliberty.tools.eclipse.test.it.LibertyPluginSWTBotDashboardTest -DmvnPath="C:\mvn" -DgradlePath="C:\gradle7\gradle-7.4.2-bin\gradle-7.4.2"   
 
 
 1. Run a single test class with test JVM in debug mode
 
-    * mvn verify -DtestClass=io.openliberty.tools.eclipse.test.it.LibertyPluginSWTBotDashboardTest  -DdebugPort=5005 -DmvnPath="C:\mvn\bin" -DgradlePath="C:\gradle7\gradle-7.4.2-bin\gradle-7.4.2\bin"   
+    * mvn verify -DtestClass=io.openliberty.tools.eclipse.test.it.LibertyPluginSWTBotDashboardTest  -DdebugPort=5005 -DmvnPath="C:\mvn" -DgradlePath="C:\gradle7\gradle-7.4.2-bin\gradle-7.4.2"   
 
 ## Run/Debug tests from Eclipse in a child Eclipse environment
 
