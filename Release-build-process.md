@@ -14,8 +14,18 @@ The release build already runs all of our test scenarios on Linux. The only requ
 
 ### 3. Upload the repository directory and repository.zip to DHE
 
-<Add instructions>
+1. SFTP using IBM intranet id to [w3-transfer.boulder.ibm.com](http://w3-transfer.boulder.ibm.com/)
+1. CD to /www/stage/export/pub/software/openliberty/liberty-tools-eclipse
+1. Make new directory for new version
+1. Transfer `repository/` and `repository.zip` to new directory and `latest/` directory
+1. Wait for sync to public site: https://public.dhe.ibm.com/ibmdl/export/pub/software/openliberty/liberty-tools-eclipse/ (should occur every hour)
 
-### 4. Create git tag and release
+### 4. Create new entry in Eclipse Marketplace
+
+1. Log in to https://marketplace.eclipse.org/content/liberty-tools
+1. Click "Edit" on marketplace entry
+1. Create new "Solution Version" for the new version being added (Add link to DHE public site)
+
+### 5. Create git tag and release
 
 <Add instructions>
