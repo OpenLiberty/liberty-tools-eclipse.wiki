@@ -28,4 +28,9 @@ The release build already runs all of our test scenarios on Linux. The only requ
 
 ### 5. Create git tag and release
 
-<Add instructions>
+1. Check out latest in local git main branch
+1. `git tag <tag_name>` e.g. `git tag liberty-tools-0.9.0.202305051539`
+1. `git push origin <tag_name>`
+1. Click on "Draft new release" here: https://github.com/OpenLiberty/liberty-tools-eclipse/releases
+1. Select newly created tag, add title and description (following previous releases)
+1. Change name of `repository.zip` to full name e.g. `io.openliberty.tools.update.eclipse-repository-0.9.0.202305051539.zip` and attach to release
