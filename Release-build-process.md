@@ -1,6 +1,9 @@
+## INTRO
+(Sorry... most of this information is usable to IBM-employees only)
+
 ### 1. Run the release build in Jenkins 
 
-https://hyc-liberty-tools-team-jenkins.swg-devops.com/job/liberty-tools-eclipse-release/ (Sorry... IBM only)
+https://hyc-liberty-tools-team-jenkins.swg-devops.com/job/liberty-tools-eclipse-release/ 
 
 The release build does the following:
 1. Clones the latest content from this git repository
