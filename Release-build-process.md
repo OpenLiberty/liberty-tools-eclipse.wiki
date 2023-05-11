@@ -1,4 +1,3 @@
-## INTRO
 (Sorry... most of this information is usable to IBM-employees only)
 
 ### 1. Run the test build in Jenkins (Optional)
