@@ -13,11 +13,6 @@ io.openliberty.tools.eclipse/trace/handlers=true
 io.openliberty.tools.eclipse/trace/ui=true
 ```
 
-## For Lemminx (XML Language Server ) 
-
-Run with env var LEMMINX_DEBUG:  
-> `LEMMINX_DEBUG=true eclipse.exe ...`
-
 ## For an end-user install
 
 The **eclipse.ini** could look like:
@@ -62,3 +57,35 @@ Like any Java process, you can include this at some point after the -vmargs:
 -vmargs
 -Xrunjdwp:transport=dt_socket,server=y,suspend=y,address=8000
 ```
+
+
+# LSP Debug
+
+## server.xml (XML, Lemminx, etc.)
+
+1) Preferences -> Language Servers -> Logs 
+   Select "LemMinX", Log to File (and console if desired)
+
+2) Logging for LCLS extension
+
+Add this into **eclipse.ini** 
+
+   > -Dorg.eclipse.wildwebdeveloper.xml.internal.XMLLanguageServer.log.level=INFO
+   
+and it will log to: ${workspace}/.metadata/lemminx.log     
+
+(not in a format we're especially used to in WAS/Liberty but there it is)
+
+### Lemminx version discovery
+
+Lemminx's XML server is started as a separate process, so it's not included as its own plugin.  This process is launched by the Wild Web Developer (WWD) XML plugin.
+
+To understand the version of Lemminx:
+ 
+1. Identify the version of WWD XML
+2. Unzip the WWD XML plugin jar and look at the included lemminx pom.properties:
+
+> cat ~\.p2\pool\plugins\org.eclipse.wildwebdeveloper.xml_1.0.2.202301201156.jar\language-servers\server\org.eclipse.lemminx-uber.jar\META-INF\maven\org.eclipse.lemminx\org.eclipse.lemminx\pom.properties
+
+shows version "0.23.0"
+			
