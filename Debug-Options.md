@@ -61,12 +61,12 @@ Like any Java process, you can include this at some point after the -vmargs:
 
 # LSP Debug
 
-## Liberty Config LS (bootstrap.properties, server.env)
+## LCLS bootstrap.properties, server.env
 
 Just run with eclipse.ini (or from cmd line) with `-consoleLog` and the info-level logging will appear
 
 
-## server.xml (XML, Lemminx, etc.)
+## LCLS server.xml (XML, Lemminx, etc.)
 
 1) Preferences -> Language Servers -> Logs 
    Select "LemMinX", Log to File (and console if desired)
