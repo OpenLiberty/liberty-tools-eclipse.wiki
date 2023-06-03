@@ -32,6 +32,12 @@ You will now see a single top-level folder in the "Project Explorer" view.  You 
 
 ## Run/Debug the Liberty Tools feature from Eclipse in a child Eclipse environment
 
+1. Ignore "Tycho Project Configurators"
+
+In newer versions of Eclipse you might need to click on the 2nd link below for each of the 'lsp4e' and the 'tests' projects.
+![image](https://github.com/OpenLiberty/liberty-tools-eclipse/assets/4081634/add0944b-267a-4b92-9d17-2a451d5be10a)
+
+
 1. Setup the target platform information (versions, addons and such).  
 
     1. Go to `releng` and open the target platform of the appropriate Eclipse release `target-platform-xxxxx/target-platform-xxxx.target` file.  (Eclipse will warn about terrible things if you try to load a target file based on a newer version of Eclipse than the "parent" Eclipse IDE you're running out of).
@@ -114,7 +120,11 @@ Xvfb :1 -ac -screen 0 1024x768x8 & export DISPLAY=:1
 
 **NOTE:** You can use the same configuration with "Debug As" to step through code in the debugger while exercising the tests.
 
+**NOTE:** These instructions apply for the "*.ut" tests as well.  Even though they don't use SWTBot they still rely on the test plugin path to set up the classpath to run these testes.
+
 ![image](https://user-images.githubusercontent.com/4081634/178267079-0548ce43-ffb1-427a-b33d-f93483bd7e3c.png)
+
+
 
 ## Notes: 
 
