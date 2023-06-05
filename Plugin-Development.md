@@ -120,7 +120,8 @@ Xvfb :1 -ac -screen 0 1024x768x8 & export DISPLAY=:1
 
 **NOTE:** You can use the same configuration with "Debug As" to step through code in the debugger while exercising the tests.
 
-**NOTE:** These instructions apply for the "*.ut" tests as well.  Even though they don't use SWTBot they still rely on the test plugin path to set up the classpath to run these testes.
+**NOTE:** These instructions apply for the "*.ut" tests as well.  Even though they don't use SWTBot they still rely on the test plugin path to set up the classpath to run these tests.
+  * **EXCEPTION:** (These notes never stop, do they?)  At the time of this writing the **io.openliberty.tools.eclipse.test.ut.LibertyPluginTychoOnlyUnitTest** test(s) can only be executed from Tycho, but NOT from Eclipse as a JUnit Plug-In test.   I couldn't figure out how to get the [**mock-maker-inline**](https://www.davidvlijmincx.com/posts/writing_higher_quality_tests_with_mockitos_inline_mock_maker/) extension to load in this environment, (and was happy enough to get it to load in Tycho).
 
 ![image](https://user-images.githubusercontent.com/4081634/178267079-0548ce43-ffb1-427a-b33d-f93483bd7e3c.png)
 
