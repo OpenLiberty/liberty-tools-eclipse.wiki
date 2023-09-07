@@ -12,7 +12,7 @@
 * [ ] Milestone  - https://github.com/OpenLiberty/liberty-tools-eclipse/milestone/4
 * [ ] Epic
 ### Test Level
-* [ ] target platform file
+* [ ] target platform file (**TODO** - details on how to initially populate/)
 * [ ] default level in POM
 * [ ] default level GHA
 * [ ] default level Jenkins
