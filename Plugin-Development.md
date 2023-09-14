@@ -75,7 +75,8 @@ In newer versions of Eclipse you might need to click on the 2nd link below for e
 NOTE: If you are running tests in a headless environment, you will need to use a tool like XVFB to export a display before issuing any Maven commands:
 ```
 sudo apt install xvfb
-Xvfb :1 -ac -screen 0 1024x768x8 & export DISPLAY=:1
+Xvfb :1 -ac -screen 0 1024x768x8 
+export DISPLAY=:1
 ```
 
 1. Run all tests (pointing to locally-installed Mvn/Gradle)
