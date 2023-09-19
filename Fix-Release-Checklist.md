@@ -20,4 +20,6 @@
 ### Other releng 
 (See https://github.com/OpenLiberty/liberty-tools-eclipse/wiki/Release-build-process)
 * [ ] Mend/Whitesource (see instructions in  ci/scans/dependency-only-mend-pom.xml)
+* [ ] Doc update
+* [ ] Eclipse Marketplace entry
 * [ ] Other?
