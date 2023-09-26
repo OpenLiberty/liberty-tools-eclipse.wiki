@@ -22,4 +22,4 @@
 * [ ] Mend/Whitesource (see instructions in  ci/scans/dependency-only-mend-pom.xml)
 * [ ] Doc update
 * [ ] Eclipse Marketplace entry
-* [ ] Other?
+* [ ] Update changelog (don't have this yet)
