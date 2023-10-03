@@ -19,7 +19,8 @@
 * [ ] Better to test vs. multiple levels in any of these envs or just one?
 ### Other releng 
 (See https://github.com/OpenLiberty/liberty-tools-eclipse/wiki/Release-build-process)
-* [ ] Mend/Whitesource (see instructions in  ci/scans/dependency-only-mend-pom.xml)
+* [ ] Mend/Whitesource scan (see instructions in  ci/scans/dependency-only-mend-pom.xml)
+* [ ] Static app scan
 * [ ] Doc update
 * [ ] Eclipse Marketplace entry
 * [ ] Update changelog (don't have this yet)
