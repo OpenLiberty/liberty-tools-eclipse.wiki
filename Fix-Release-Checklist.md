@@ -23,4 +23,4 @@
 * [ ] Static app scan
 * [ ] Doc update
 * [ ] Eclipse Marketplace entry
-* [ ] Update changelog (don't have this yet)
+* [ ] Update [CHANGELOG.md](https://github.com/OpenLiberty/liberty-tools-eclipse/blob/main/CHANGELOG.md)
