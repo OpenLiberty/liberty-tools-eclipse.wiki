@@ -50,6 +50,14 @@ To debug all the language servers, start the hosting Eclipse with JVM sysprop li
 
 You can narrow this down to a subset if you'd like it to be less disruptive.
 
+### Suspend
+
+To start the JVM in a suspended state while the debugger is attached, use, e.g:
+
+> -Dio.openliberty.tools.eclipse.mpls.LibertyMPLSConnection.debugSuspend=y
+
+(use the corresponding property for each LS based on the classnames above) 
+
 ## Debugging end-user install
 
 Like any Java process, you can include this at some point after the -vmargs:
