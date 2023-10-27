@@ -52,6 +52,8 @@ You can narrow this down to a subset if you'd like it to be less disruptive.
 
 ### Suspend
 
+By default the JVM will launch but not be suspended, when the debug port is set.
+
 To start the JVM in a suspended state while the debugger is attached, use, e.g:
 
 > -Dio.openliberty.tools.eclipse.mpls.LibertyMPLSConnection.debugSuspend=y
