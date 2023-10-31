@@ -21,6 +21,7 @@
 (See https://github.com/OpenLiberty/liberty-tools-eclipse/wiki/Release-build-process)
 * [ ] Mend/Whitesource scan (see instructions in  ci/scans/dependency-only-mend-pom.xml)
 * [ ] Static app scan
+* [ ] Update NOTICE file after dep scan
 * [ ] Doc update
 * [ ] Eclipse Marketplace entry
 * [ ] Update [CHANGELOG.md](https://github.com/OpenLiberty/liberty-tools-eclipse/blob/main/CHANGELOG.md)
