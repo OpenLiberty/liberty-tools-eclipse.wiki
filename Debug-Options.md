@@ -91,6 +91,8 @@ and it will log to: ${workspace}/.metadata/lemminx.log
 
 (not in a format we're especially used to in WAS/Liberty but there it is)
 
+**WARNING:** - If I ran the XML LS in debug mode and failed to attach the debugger in time, it seemed it messed up logging for the lifetime of the JVM.
+
 ### Lemminx version discovery
 
 Lemminx's XML server is started as a separate process, so it's not included as its own plugin.  This process is launched by the Wild Web Developer (WWD) XML plugin.
