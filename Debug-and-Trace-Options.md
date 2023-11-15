@@ -106,4 +106,8 @@ To understand the version of Lemminx:
 > cat ~\.p2\pool\plugins\org.eclipse.wildwebdeveloper.xml_1.0.2.202301201156.jar\language-servers\server\org.eclipse.lemminx-uber.jar\META-INF\maven\org.eclipse.lemminx\org.eclipse.lemminx\pom.properties
 
 shows version "0.23.0"
+
+## FURTHER INFO
+
+For Xtrace and dumps, see approach outlined [here](https://github.com/OpenLiberty/liberty-tools-eclipse/issues/134#issuecomment-1331439865) comment 
 			
