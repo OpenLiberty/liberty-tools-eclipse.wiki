@@ -109,5 +109,5 @@ shows version "0.23.0"
 
 ## FURTHER INFO
 
-For Xtrace and dumps, see approach outlined [here](https://github.com/OpenLiberty/liberty-tools-eclipse/issues/134#issuecomment-1331439865) comment 
+For Xtrace and dumps, see approach outlined [here](https://github.com/OpenLiberty/liberty-tools-eclipse/issues/134#issuecomment-1331439865) 
 			
