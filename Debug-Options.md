@@ -1,0 +1,1 @@
+Moved [here](https://github.com/OpenLiberty/liberty-tools-eclipse/wiki/Debug-and-Trace-Options)
