@@ -24,7 +24,7 @@ C:/wdt2/debug.opts
 # Attaching Debugger to Maven while running from Liberty Tools Eclipse (since the user can't run 'mvnDebug')
 
 1. Create a file in the project app root named `.mvn/jvm.config` with contents:
-`-Xdebug -Xrunjdwp:transport=dt_socket,server=y,suspend=y,address=8000`
+`-Xdebug -agentlib:jdwp=transport=dt_socket,server=y,suspend=y,address=8000`
 (or use **suspend=n** if that's more convenient)
 
 (not sure what version of Maven adds this support...just look in the 'mvn' script to see if this is read)
@@ -65,7 +65,7 @@ To start the JVM in a suspended state while the debugger is attached, use, e.g:
 Like any Java process, you can include this at some point after the -vmargs:
 ```text
 -vmargs
--Xrunjdwp:transport=dt_socket,server=y,suspend=y,address=8000
+-agentlib:jdwp=transport=dt_socket,server=y,suspend=n,address=7999
 ```
 
 
