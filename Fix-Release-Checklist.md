@@ -8,9 +8,9 @@
 * [ ] Update jdtls deps?    
 * [ ] Update other Category.xml / feature.xml deps?
 ### Tracking
-* [ ] Release Plan - https://github.com/orgs/openLiberty/projects/21
-* [ ] Milestone  - https://github.com/OpenLiberty/liberty-tools-eclipse/milestone/4
-* [ ] Epic
+* [ ] Milestone  - e.g. https://github.com/OpenLiberty/liberty-tools-eclipse/milestone/4
+* [ ] Release Plan - https://github.com/orgs/openLiberty/projects/21  (make sure it includes the Milestone highlights so we can bubble up the most important elements to a broader view of Liberty Tools / DevEx work).
+* [ ] Epic issue (this issue)
 ### Test Level
 * [ ] target platform file (copy from last version, update URLs, Ctrl+Space to populate new versions, try to align version with target Eclipse install like with Mend scan contents)
 * [ ] default level in POM
