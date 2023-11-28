@@ -32,10 +32,6 @@ C:/wdt2/debug.opts
 
 # Language Server Debug
 
-## Liberty LS
-
-To debug lemminx, start the hosting Eclipse with JVM sysprop like:  `-Dorg.eclipse.wildwebdeveloper.xml.internal.XMLLanguageServer.debugPort=8000`  (from [https://github.com/eclipse/wildwebdeveloper/blob/master/org.eclipse.wildwebdevelop[…]rg/eclipse/wildwebdeveloper/xml/internal/XMLLanguageServer.java](https://github.com/eclipse/wildwebdeveloper/blob/master/org.eclipse.wildwebdeveloper.xml/src/org/eclipse/wildwebdeveloper/xml/internal/XMLLanguageServer.java#L77))
-
 ## Debugger
 
 To debug all the language servers, start the hosting Eclipse with JVM sysprop like this (set in **Arguments** tab under **VM Arguments**): 
@@ -59,6 +55,10 @@ To start the JVM in a suspended state while the debugger is attached, use, e.g:
 > -Dio.openliberty.tools.eclipse.mpls.LibertyMPLSConnection.debugSuspend=y
 
 (use the corresponding property for each LS based on the classnames above) 
+
+### Reference
+
+See [here](https://github.com/eclipse/wildwebdeveloper/blob/master/org.eclipse.wildwebdeveloper.xml/src/org/eclipse/wildwebdeveloper/xml/internal/XMLLanguageServer.java#L77)
 
 ## Debugging end-user install
 
