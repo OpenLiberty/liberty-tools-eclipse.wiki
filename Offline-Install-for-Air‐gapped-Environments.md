@@ -8,28 +8,32 @@ Installing Liberty Tools for Eclipse in an offline, air-gapped environment requi
 
 `eclipse -nosplash -verbose -application org.eclipse.equinox.p2.artifact.repository.mirrorApplication -source https://public.dhe.ibm.com/ibmdl/export/pub/software/openliberty/liberty-tools-eclipse/23.0.12/repository/ -destination file:/path/to/your/mirror/directory`
 
-**Eclipse 2023-09 repository:**
+**Eclipse 2023-09**
 
 `eclipse -nosplash -verbose -application org.eclipse.equinox.p2.metadata.repository.mirrorApplication -source https://download.eclipse.org/releases/2023-09/[202309131000/](https://download.eclipse.org/releases/2023-09/202309131000/) -destination file:/path/to/your/mirror/directory`
 
 `eclipse -nosplash -verbose -application org.eclipse.equinox.p2.artifact.repository.mirrorApplication -source https://download.eclipse.org/releases/2023-09/[202309131000/](https://download.eclipse.org/releases/2023-09/202309131000/) -destination file:/path/to/your/mirror/directory`
 
-### LSP4MP
+**LSP4MP**
+
 `eclipse -nosplash -verbose -application org.eclipse.equinox.p2.metadata.repository.mirrorApplication -source https://download.eclipse.org/lsp4mp/releases/0.10.0/repository/ -destination file:/path/to/your/mirror/directory`
 
 `eclipse -nosplash -verbose -application org.eclipse.equinox.p2.artifact.repository.mirrorApplication -source https://download.eclipse.org/lsp4mp/releases/0.10.0/repository/ -destination file:/path/to/your/mirror/directory`
 
-### LSP4Jakarta
+**LSP4Jakarta**
+
 `eclipse -nosplash -verbose -application org.eclipse.equinox.p2.metadata.repository.mirrorApplication -source https://download.eclipse.org/lsp4jakarta/snapshots/0.2.0/repository/  -destination file:/path/to/your/mirror/directory`
 
 `eclipse -nosplash -verbose -application org.eclipse.equinox.p2.artifact.repository.mirrorApplication -source https://download.eclipse.org/lsp4jakarta/snapshots/0.2.0/repository/  -destination file:/path/to/your/mirror/directory`
 
-### JDT.LS.CORE
+**JDT.LS.CORE**
+
 `eclipse -nosplash -verbose -application org.eclipse.equinox.p2.metadata.repository.mirrorApplication -source https://download.eclipse.org/jdtls/milestones/1.28.0/repository/ -destination file:/path/to/your/mirror/directory`
 
 `eclipse -nosplash -verbose -application org.eclipse.equinox.p2.artifact.repository.mirrorApplication -source https://download.eclipse.org/jdtls/milestones/1.28.0/repository/ -destination file:/path/to/your/mirror/directory`
 
-### LSP4E.JDT
+**LSP4E.JDT**
+
 `eclipse -nosplash -verbose -application org.eclipse.equinox.p2.metadata.repository.mirrorApplication -source https://download.eclipse.org/lsp4e/releases/0.24.1/  -destination file:/path/to/your/mirror/directory`
 
 `eclipse -nosplash -verbose -application org.eclipse.equinox.p2.artifact.repository.mirrorApplication -source https://download.eclipse.org/lsp4e/releases/0.24.1/  -destination file:/path/to/your/mirror/directory`
