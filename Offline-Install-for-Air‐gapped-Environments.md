@@ -10,9 +10,9 @@ Installing Liberty Tools for Eclipse in an offline, air-gapped environment requi
 
 **Eclipse 2023-09**
 
-`eclipse -nosplash -verbose -application org.eclipse.equinox.p2.metadata.repository.mirrorApplication -source https://download.eclipse.org/releases/2023-09/[202309131000/](https://download.eclipse.org/releases/2023-09/202309131000/) -destination file:/path/to/your/mirror/directory`
+`eclipse -nosplash -verbose -application org.eclipse.equinox.p2.metadata.repository.mirrorApplication -source https://download.eclipse.org/releases/2023-09/202309131000/ -destination file:/path/to/your/mirror/directory`
 
-`eclipse -nosplash -verbose -application org.eclipse.equinox.p2.artifact.repository.mirrorApplication -source https://download.eclipse.org/releases/2023-09/[202309131000/](https://download.eclipse.org/releases/2023-09/202309131000/) -destination file:/path/to/your/mirror/directory`
+`eclipse -nosplash -verbose -application org.eclipse.equinox.p2.artifact.repository.mirrorApplication -source https://download.eclipse.org/releases/2023-09/202309131000/ -destination file:/path/to/your/mirror/directory`
 
 **LSP4MP**
 
@@ -22,9 +22,9 @@ Installing Liberty Tools for Eclipse in an offline, air-gapped environment requi
 
 **LSP4Jakarta**
 
-`eclipse -nosplash -verbose -application org.eclipse.equinox.p2.metadata.repository.mirrorApplication -source https://download.eclipse.org/lsp4jakarta/snapshots/0.2.0/repository/  -destination file:/path/to/your/mirror/directory`
+`eclipse -nosplash -verbose -application org.eclipse.equinox.p2.metadata.repository.mirrorApplication -source https://download.eclipse.org/lsp4jakarta/releases/0.2.0/repository/  -destination file:/path/to/your/mirror/directory`
 
-`eclipse -nosplash -verbose -application org.eclipse.equinox.p2.artifact.repository.mirrorApplication -source https://download.eclipse.org/lsp4jakarta/snapshots/0.2.0/repository/  -destination file:/path/to/your/mirror/directory`
+`eclipse -nosplash -verbose -application org.eclipse.equinox.p2.artifact.repository.mirrorApplication -source https://download.eclipse.org/lsp4jakarta/releases/0.2.0/repository/  -destination file:/path/to/your/mirror/directory`
 
 **JDT.LS.CORE**
 
