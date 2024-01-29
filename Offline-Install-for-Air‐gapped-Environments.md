@@ -1,9 +1,11 @@
-Installing Liberty Tools for Eclipse in an offline, air-gapped environment requires that you first setup a mirror of the Liberty Tools repository and required dependencies. This can be done by using the eclipse executable and running the following commands for each of the repositories. 
-
-> NOTE: The following commands are an example using Liberty Tools for Eclipse version 23.0.12 which supports Eclipse 2023-09. The repositories may be different for other versions of Liberty tools for Eclipse but generally will be:
+Installing Liberty Tools for Eclipse in an offline, air-gapped environment requires that you first setup a mirror of the Liberty Tools repository and required dependencies. The repositories to mirror will generally be:
 1. The Liberty Tools for Eclipse repository
 2. The supported quarterly Eclipse repository
 3. The repositories listed in [category.xml](https://github.com/OpenLiberty/liberty-tools-eclipse/blob/main/releng/io.openliberty.tools.update/category.xml)
+
+This can be done by using the eclipse executable and running the following commands.
+
+> NOTE: The following commands are an example using Liberty Tools for Eclipse version 23.0.12 which supports Eclipse 2023-09. The repositories may be different for other versions of Liberty tools for Eclipse. 
 
 **Liberty Tools for Eclipse**
 
