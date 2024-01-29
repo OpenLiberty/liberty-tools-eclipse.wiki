@@ -1,6 +1,9 @@
-Installing Liberty Tools for Eclipse in an offline, air-gapped environment requires that you first setup a mirror of the Liberty Tools repository and required dependencies. This can be done by using the eclipse executable and running the following commands for each of the repositories.
+Installing Liberty Tools for Eclipse in an offline, air-gapped environment requires that you first setup a mirror of the Liberty Tools repository and required dependencies. This can be done by using the eclipse executable and running the following commands for each of the repositories. 
 
-> NOTE: The following commands are an example using Liberty Tools for Eclipse version 23.0.12 which supports Eclipse 2023-09. The repositories may be different for other versions of Liberty tools for Eclipse
+> NOTE: The following commands are an example using Liberty Tools for Eclipse version 23.0.12 which supports Eclipse 2023-09. The repositories may be different for other versions of Liberty tools for Eclipse but generally will be:
+1. The Liberty Tools for Eclipse repository
+2. The supported quarterly Eclipse repository
+3. The repositories listed in [category.xml](https://github.com/OpenLiberty/liberty-tools-eclipse/blob/main/releng/io.openliberty.tools.update/category.xml)
 
 **Liberty Tools for Eclipse**
 
@@ -31,9 +34,3 @@ Installing Liberty Tools for Eclipse in an offline, air-gapped environment requi
 `eclipse -nosplash -verbose -application org.eclipse.equinox.p2.metadata.repository.mirrorApplication -source https://download.eclipse.org/jdtls/milestones/1.28.0/repository/ -destination file:/path/to/your/mirror/directory`
 
 `eclipse -nosplash -verbose -application org.eclipse.equinox.p2.artifact.repository.mirrorApplication -source https://download.eclipse.org/jdtls/milestones/1.28.0/repository/ -destination file:/path/to/your/mirror/directory`
-
-**LSP4E.JDT**
-
-`eclipse -nosplash -verbose -application org.eclipse.equinox.p2.metadata.repository.mirrorApplication -source https://download.eclipse.org/lsp4e/releases/0.24.1/  -destination file:/path/to/your/mirror/directory`
-
-`eclipse -nosplash -verbose -application org.eclipse.equinox.p2.artifact.repository.mirrorApplication -source https://download.eclipse.org/lsp4e/releases/0.24.1/  -destination file:/path/to/your/mirror/directory`
