@@ -4,8 +4,8 @@
 * [ ] Update LCLS Dep
 * [ ] Update LSP4MP?
 * [ ] Update LSP4Jakarta?
-* [ ] Update lsp4e/lsp4j deps?    
-* [ ] Update jdtls deps?    
+* [ ] Update lsp4e/lsp4j deps?  Probably each quarter we should assume we use the quarterly update in the Eclipse release (whether it comes from the platform itself or another bundled component like WWD) as a starting point.  But sometimes because of bugs we need to use a custom, newer (or older?) version.  Sometimes we might follow the JBoss/Quarkus or lsp4mp leads.  Don't assume though that because we used a custom version last quarter that we either want to use a new custom one or keep the version the same this quarter.  Again, the version you get with the vanilla Eclipse package install is a good starting point each quarter.
+* [ ] Update jdtls deps?   (Similar as lsp4e/lsp4j)
 * [ ] Update other Category.xml / feature.xml deps?
 ### Tracking
 * [ ] Milestone  - e.g. https://github.com/OpenLiberty/liberty-tools-eclipse/milestone/4
