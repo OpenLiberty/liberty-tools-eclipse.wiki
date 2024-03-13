@@ -26,3 +26,4 @@
 * [ ] Doc update
 * [ ] Eclipse Marketplace entry
 * [ ] Update [CHANGELOG.md](https://github.com/OpenLiberty/liberty-tools-eclipse/blob/main/CHANGELOG.md).  (Try GH 'compare', e.g. [this](https://github.com/OpenLiberty/liberty-tools-eclipse/compare/liberty-tools-23.0.9.202309271814...liberty-tools-23.0.12.202311281452).)
+* [ ] FINALLY - tag/release in Git/GitHub
