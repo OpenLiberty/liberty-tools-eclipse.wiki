@@ -100,12 +100,18 @@ Lemminx's XML server is started as a separate process, so it's not included as i
 
 To understand the version of Lemminx:
  
-1. Identify the version of WWD XML
-2. Unzip the WWD XML plugin jar and look at the included lemminx pom.properties:
+1. Identify the version of WWD XML (via **Help->About Eclipse IDE**)
+2. Unzip the corresponding WWD XML plugin jar 
 
-> cat ~\.p2\pool\plugins\org.eclipse.wildwebdeveloper.xml_1.0.2.202301201156.jar\language-servers\server\org.eclipse.lemminx-uber.jar\META-INF\maven\org.eclipse.lemminx\org.eclipse.lemminx\pom.properties
+> jar xf ~\.p2\pool\plugins\org.eclipse.wildwebdeveloper.xml_1.0.2.202301201156.jar
 
-shows version "0.23.0"
+3. In the unzipped contents, find the lemminx uber jar and unzip it
+>  jar xf language-servers/server/org.eclipse.lemminx-uber.jar
+
+4. Look at the included lemminx pom.properties: 
+> cat META-INF\maven\org.eclipse.lemminx\org.eclipse.lemminx\pom.properties
+
+shows version "0.27.0"
 
 ## FURTHER INFO
 
