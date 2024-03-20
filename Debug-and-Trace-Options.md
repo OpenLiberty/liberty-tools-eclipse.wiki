@@ -114,7 +114,7 @@ To understand the version of Lemminx:
 
 | Platform Date | Lemminx Version |
 |----|----|
-| 2023-06 | version=0.25.0 |
+| 2023-06 | version 0.25.0 |
 | 2023-09 | version 0.27.0 |
 | 2023-12 | version 0.27.0 |
 
