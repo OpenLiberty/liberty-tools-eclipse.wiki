@@ -111,7 +111,12 @@ To understand the version of Lemminx:
 4. Look at the included lemminx pom.properties: 
 > cat META-INF\maven\org.eclipse.lemminx\org.eclipse.lemminx\pom.properties
 
-**shows version "0.27.0"**
+
+| Platform Date | Lemminx Version |
+|----|----|
+| 2023-06 | version=0.25.0 |
+| 2023-09 | version 0.27.0 |
+| 2023-12 | version 0.27.0 |
 
 ## FURTHER INFO
 
