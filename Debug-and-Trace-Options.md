@@ -112,11 +112,12 @@ To understand the version of Lemminx:
 > cat META-INF\maven\org.eclipse.lemminx\org.eclipse.lemminx\pom.properties
 
 
-| Platform Date | Lemminx Version |
-|----|----|
-| 2023-06 | version 0.25.0 |
-| 2023-09 | version 0.27.0 |
-| 2023-12 | version 0.27.0 |
+| Platform Date | Lemminx Version | LTE targeted (or working) version(s) |
+|----|----|----|
+| 2023-03 | version 0.23.0 | 23.0.6, 23.0.7 |
+| 2023-06 | version 0.25.0 | 23.0.9 |
+| 2023-09 | version 0.27.0 | 23.0.12 |
+| 2023-12 | version 0.27.0 | 23.0.12, 24.0.3 |
 
 ## FURTHER INFO
 
