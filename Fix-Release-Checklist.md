@@ -21,8 +21,7 @@
 * [ ] Manual test against latest release (N+1), e.g. Eclipse 2024-03 for LTE 24.0.3
 ### Other releng 
 (See https://github.com/OpenLiberty/liberty-tools-eclipse/wiki/Release-build-process)
-* [ ] Mend/Whitesource scan (see instructions in  ci/scans/dependency-only-mend-pom.xml)
-* [ ] Contrast Scan
+* [ ] Mend OSS dependency and app scans
 * [ ] Update NOTICES file after dep scan
 * [ ] Doc update
 * [ ] Eclipse Marketplace entry
