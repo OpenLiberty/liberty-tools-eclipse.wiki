@@ -6,7 +6,7 @@
 * [ ] Update LSP4MP?
 * [ ] Update LSP4Jakarta?
 * [ ] Update JDT-LS (use latest version that supports the target platform (see [JDT-LS changelog](https://github.com/eclipse-jdtls/eclipse.jdt.ls/blob/main/CHANGELOG.md))
-* [ ] Update lsp4e/lsp4j deps?  Probably each quarter we should assume we use the quarterly update in the Eclipse release (whether it comes from the platform itself or another bundled component like WWD) as a starting point.  But sometimes because of bugs we need to use a custom, newer (or older?) version.  Sometimes we might follow the JBoss/Quarkus or lsp4mp leads.  Don't assume though that because we used a custom version last quarter that we either want to use a new custom one or keep the version the same this quarter.  Again, the version you get with the vanilla Eclipse package install is a good starting point each quarter.
+* [ ] Update lsp4e/lsp4j deps?  This may not be necessary, but we have lsp4j defined in our target-platform and in category.xml. This is included with the Eclipse IDE and our strategy is to stay current with what is shipped with the IDE. LSP4E had been manually defined in our plugin in the past since we needed a specific version, but no longer. For now, let's keep lsp4j defined and just update it to what is shipped with Eclipse. 
 * [ ] Update other Category.xml / feature.xml deps?
 ### Tracking
 * [ ] Milestone  - e.g. https://github.com/OpenLiberty/liberty-tools-eclipse/milestone/4
