@@ -2,7 +2,6 @@
 (From https://github.com/OpenLiberty/liberty-tools-eclipse/wiki/Fix-Release-Checklist)
 ### Dependencies
 * [ ] Update LCLS Dep?
-  * [ ] Ensure Liberty XSDs are updated
 * [ ] Update LSP4MP?
 * [ ] Update LSP4Jakarta?
 * [ ] Update JDT-LS (use latest version that supports the target platform (see [JDT-LS changelog](https://github.com/eclipse-jdtls/eclipse.jdt.ls/blob/main/CHANGELOG.md))
