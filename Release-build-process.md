@@ -21,7 +21,7 @@ The release build already runs all of our test scenarios on Linux. The only requ
 
 ### 4. Upload the repository directory and repository.zip to DHE
 
-1. SFTP using IBM intranet id to [w3-transfer.boulder.ibm.com](http://w3-transfer.boulder.ibm.com/)
+1. SFTP using IBM intranet id to ibmdl.dhe.ibm.com
 1. CD to /www/stage/export/pub/software/openliberty/liberty-tools-eclipse
 1. If there is not a breaking change between Eclipse IDE versions, go to the most current IDE directory. If there is a breaking change between Eclipse IDE versions, create a new directory for the targeted Eclipse IDE version along with a latest directory
 1. Make new directory for the new LTE version
