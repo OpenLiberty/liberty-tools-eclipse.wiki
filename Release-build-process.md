@@ -32,7 +32,7 @@ The release build already runs all of our test scenarios on Linux. The only requ
 
 1. Log in to https://marketplace.eclipse.org/content/liberty-tools
 1. Click "Edit" on marketplace entry
-1. Create new "Solution Version" for the new version being added (Add link to DHE public site)
+1. Update the latest "Solution Version". There are many solutions listed here. The only one we need to modify is the last one that is using the "latest" directory in DHE. Two updates need to be made: 1. Change the version to our new version. 2. Check the box for the latest targeted Eclipse IDE release. Scroll down and click "Update". 
 
 ### 6. Create git tag and release
 
