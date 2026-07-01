@@ -18,7 +18,7 @@
 * [ ] Manual test against latest Eclipse release (N+1) to catch issues ahead of time for next release
 ### Other releng 
 (See https://github.com/OpenLiberty/liberty-tools-eclipse/wiki/Release-build-process)
-* [ ] Mend OSS dependency and app scans
+* [ ] Mend OSS dependency and app scans (https://github.ibm.com/liberty-dev-ex/liberty-tools-eclipse/wiki/To-do-an-updated-scan)
 * [ ] Update NOTICES file after dep scan
 * [ ] Doc updates
 * [ ] Eclipse Marketplace entry
