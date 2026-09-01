@@ -19,6 +19,7 @@
 ### Other releng 
 (See https://github.com/OpenLiberty/liberty-tools-eclipse/wiki/Release-build-process)
 * [ ] Mend OSS dependency and app scans (https://github.ibm.com/liberty-dev-ex/liberty-tools-eclipse/wiki/To-do-an-updated-scan)
+* [ ] Update URL list in [AMA-DT repo](https://github.ibm.com/wca-java/app-mod-eclipse-extension/blob/main/resources/airgap/mirror_p2_repositories.sh#L28) for updated LTE dependencies.
 * [ ] Update NOTICES file after dep scan
 * [ ] Doc updates
 * [ ] Eclipse Marketplace entry
